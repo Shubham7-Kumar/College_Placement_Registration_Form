@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CampusLaunch | Placement Registration</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark site-nav">
+    <div class="container"><a class="navbar-brand fw-bold" href="#top"><span class="brand-mark">C</span> CampusLaunch</a><span class="nav-note">PLACEMENT CELL · 2026</span></div>
+  </nav>
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="eyebrow"><span></span> YOUR NEXT CHAPTER STARTS HERE</div>
+        <h1>Get ready to<br><em>launch your career.</em></h1>
+        <p>Register for campus placement opportunities. Share your details, interests, and resume with the placement cell.</p>
+        <div class="hero-meta"><span>✦ &nbsp;One simple registration</span><span>↗ &nbsp;Built for your next opportunity</span></div>
+      </div>
+      <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+    </section>
+
+    <section class="container form-wrap">
+      <div class="form-heading"><div><div class="section-kicker">STUDENT APPLICATION</div><h2>Placement registration</h2><p>Complete all required fields to submit your application.</p></div><div class="required-note"><span>*</span> Required fields</div></div>
+      <form id="placementForm" action="submit.php" method="post" enctype="multipart/form-data" novalidate>
+        <div class="form-section">
+          <div class="section-title"><span class="step">01</span><div><h3>About you</h3><p>Let us know who you are.</p></div></div>
+          <div class="row g-3">
+            <div class="col-md-6"><label for="full_name" class="form-label">Full name <span>*</span></label><input class="form-control" type="text" id="full_name" name="full_name" maxlength="100" required placeholder="As shown on your college ID"><div class="invalid-feedback">Please enter your full name.</div></div>
+            <div class="col-md-6"><label for="usn" class="form-label">University seat number (USN) <span>*</span></label><input class="form-control text-uppercase" type="text" id="usn" name="usn" maxlength="20" required placeholder="e.g. 1XX22CS001"><div class="invalid-feedback">Please enter your USN.</div></div>
+            <div class="col-md-6"><label for="email" class="form-label">College email <span>*</span></label><input class="form-control" type="email" id="email" name="email" maxlength="120" required placeholder="you@college.edu"><div class="invalid-feedback">Enter a valid email address.</div></div>
+            <div class="col-md-6"><label for="phone" class="form-label">Phone number <span>*</span></label><input class="form-control" type="tel" id="phone" name="phone" maxlength="15" required placeholder="10-digit mobile number"><div class="invalid-feedback">Enter a valid phone number.</div></div>
+          </div>
+        </div>
+
+        <div class="form-section">
+          <div class="section-title"><span class="step">02</span><div><h3>Academic details</h3><p>Your current academic standing.</p></div></div>
+          <div class="row g-3">
+            <div class="col-md-6"><label for="branch" class="form-label">Branch <span>*</span></label><select class="form-select" id="branch" name="branch" required><option value="">Choose your branch</option><option>Computer Science and Engineering</option><option>Information Science and Engineering</option><option>Electronics and Communication Engineering</option><option>Electrical and Electronics Engineering</option><option>Mechanical Engineering</option><option>Civil Engineering</option><option>Artificial Intelligence and Machine Learning</option><option>Other</option></select><div class="invalid-feedback">Please select your branch.</div></div>
+            <div class="col-md-3"><label for="cgpa" class="form-label">Current CGPA <span>*</span></label><input class="form-control" id="cgpa" name="cgpa" type="number" min="0" max="10" step="0.01" required placeholder="e.g. 8.25"><div class="invalid-feedback">Enter a CGPA between 0 and 10.</div></div>
+            <div class="col-md-3"><label for="backlogs" class="form-label">Active backlogs <span>*</span></label><input class="form-control" id="backlogs" name="backlogs" type="number" min="0" max="99" step="1" required value="0"><div class="invalid-feedback">Enter 0 or more.</div></div>
+          </div>
+        </div>
+
+        <div class="form-section">
+          <div class="section-title"><span class="step">03</span><div><h3>Your interests</h3><p>Choose the areas you would like to explore.</p></div></div>
+          <fieldset class="interest-field"><legend class="form-label">Preferred job roles <span>*</span> <small>(select at least one)</small></legend><div class="interest-grid">
+            <label class="interest-option"><input type="checkbox" name="roles[]" value="Software Development"><span>Software development</span></label>
+            <label class="interest-option"><input type="checkbox" name="roles[]" value="Data and Analytics"><span>Data &amp; analytics</span></label>
+            <label class="interest-option"><input type="checkbox" name="roles[]" value="Web Development"><span>Web development</span></label>
+            <label class="interest-option"><input type="checkbox" name="roles[]" value="Networking and Cybersecurity"><span>Networking &amp; cybersecurity</span></label>
+            <label class="interest-option"><input type="checkbox" name="roles[]" value="Design and Product"><span>Design &amp; product</span></label>
+            <label class="interest-option"><input type="checkbox" name="roles[]" value="Other"><span>Other</span></label>
+          </div><div id="rolesError" class="roles-error">Choose at least one preferred role.</div><div id="otherRoleWrap" class="mt-3" style="display:none"><label for="other_role" class="form-label">Write your preferred role <span>*</span></label><input class="form-control" id="other_role" name="other_role" type="text" maxlength="80" placeholder="Enter a role or career area"><div class="invalid-feedback">Please enter the role you have in mind.</div></div></fieldset>
+          <div class="row g-3 mt-2"><div class="col-12"><label for="skills" class="form-label">Key skills <small>(optional)</small></label><textarea class="form-control" id="skills" name="skills" rows="3" maxlength="1000" placeholder="For example: Java, SQL, teamwork"></textarea><div class="form-text">Separate skills with commas. Maximum 1,000 characters.</div></div></div>
+        </div>
+
+        <div class="form-section last-section">
+          <div class="section-title"><span class="step">04</span><div><h3>Attach your resume</h3><p>PDF only, up to 2 MB.</p></div></div>
+          <label for="resume" class="upload-box"><span class="upload-icon">↑</span><span><strong>Choose your resume</strong><small id="fileName">PDF file, maximum size 2 MB</small></span><input type="file" id="resume" name="resume" accept=".pdf,application/pdf" required><span class="browse-label">Browse files</span></label><div class="invalid-feedback" id="resumeError">Please attach a PDF resume no larger than 2 MB.</div>
+          <div class="form-check consent"><input class="form-check-input" type="checkbox" id="consent" name="consent" value="yes" required><label class="form-check-label" for="consent">I confirm that the information above is accurate and agree to share it with the college placement cell. <span>*</span></label><div class="invalid-feedback">Please confirm before submitting.</div></div>
+        </div>
+        <div class="submit-row"><div class="privacy-note">Your application details are shared with the placement cell.</div><button type="submit" class="btn submit-btn">Submit registration <span>↗</span></button></div>
+      </form>
+    </section>
+  </main>
+  <footer><div class="container"><span>CampusLaunch</span><span>College Placement Registration · 2026</span></div></footer>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
